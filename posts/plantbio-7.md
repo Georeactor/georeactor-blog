@@ -5,13 +5,13 @@ snippet: Arrival of natural language + protein LLMs
 tags: bioseries,ml
 ---
 
-## Arrival of natural language + protein LLMs 
+## Arrival of 3 natural language + protein LLMs 
 
 On November 16th Xinming Tu made a blog post [Claude was trained on protein sequences at scale](https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/) about off-the-shelf Fable 5.2 and Opus 5.5 having a surprising understanding of amino acid sequences (example MANLGCWMLVL…). Although these are natural language models, they could continually predict the next amino acid in a sequence, and they react differently to shuffled, unreal sequences. Their prediction abilities are on par with purpose-built models trained only on proteins:
 
 > Fable 5.2 beats every open protein language model we ran, and Opus 5.5 is level with ProtGPT3–10B
 
-This maybe activated some people at OpenAI to publish, because on the 24th they posted their paper [GPT-6 as a Universal Foundation Model for Protein](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/) (link is to their more accessible blog post). GPT-6.2 and internal models could create binder sequences (designed to attach to a specific protein or molecule), which went through some additional processing by SolubleMPNN, and then were tested in the lab by a partner company (Onava). <br/>
+This maybe activated some people at OpenAI to publish, because on the 24th they posted their paper [GPT-6 as a Universal Foundation Model for Protei Biology: Beyond Specialized Models](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/) (link is to their more accessible blog post). GPT-6.2 and internal models could create binder sequences (designed to attach to a specific protein or molecule), which went through some additional processing by SolubleMPNN, and then were tested in the lab by a partner company (Onava). <br/>
 Not only do they work, they say
 
 > our internal models generally achieve higher in silico success rates than RFdiffusion <br/>
@@ -60,7 +60,7 @@ Part of the reason that AgroNT and now HuggingFace Carbon-X are interesting is t
 <li>
 One of the reasons which I backed off from natural language + bio LLMs was that I didn't think it was working? Specifically there were questions if models reading a sequence need help to 'visualize' the 3D structure, if reading in a single direction was limiting causal models.<br/>
 If we include DNA and "transcriptomes" of specific cells - influential sequences could be thousands of tokens apart or further, and they are not bound by the limits of human languages and grammars which will remain the core training data and post-training focus of OpenAI. If GPT-7+ can compute and reason their way around these problems, awesome, but it might take a lot of tokens to make 100 candidates (which then need additional refinement by SolubleMPNN) compared to existing tools which run in-browser. <br/>
-But I still feel a little bad for doubting, and a little weird about it being real now.
+But I still feel a little bad for doubting, and it's weird that it's real now.
 </li>
 </ul>
 
