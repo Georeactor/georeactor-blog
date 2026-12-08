@@ -1,5 +1,5 @@
 ---
-title: December Read: Globe-trotting Plant Hunting
+title: Globe-trotting Plant Hunting
 published_at: 2026-12-08T12:24:00.000Z
 tags: books
 ---
