@@ -66,8 +66,7 @@ In one letter, Meyer wrote "I will become famous […] just wait a century or tw
 
 The author rarely explores Meyer's personal and political views, beyond his being seen as an oddball, unhappy at a desk job, and disappointed by the outbreak of war (comments on 
 internationalism possibly anticipating the League of Nations). <br/>
-There is little exploration of a romantic relationship and "settling down", though the author records teasing letters to Fairchild's young suffragette secretary, Grace Cramer. Every source has the same few points based on a mention in Fairchild's memoir.
-I found a Grace Cramer from Kansas City who might fit the description?  https://ancestors.familysearch.org/en/LDFX-XXL/grace-waneta-cramer-1895-1989
+There is little exploration of a romantic relationship and "settling down", though the author records teasing letters to Fairchild's young suffragette secretary, Grace Cramer (update: married name Clime? I found a Grace Waneta Cramer Spawn online, apparently not her). Every source has the same few points based on a mention in Fairchild's memoir.
 
 Surprised to see Abercrombie & Fitch (est. 1892), and Sandwich, Mass., mentioned. <br/>
 They also had the ["magic lantern"](https://en.wikipedia.org/wiki/Magic_lantern) to project photographs. Wikipedia says this took off in education in the 19th century.
