@@ -12,7 +12,7 @@ I could just - fuck it.<br/>
 A beat.<br/>
 "You've seen that they made a movie?"<br/>
 "Yes, yes I have. I was thinking of you."<br/>
-"Well, our Harper was asking if you to come see the movie with us."<br/>
+"Well, our Harper was asking if you would come see the movie with us."<br/>
 "I… I don't know if I was going to see it."<br/>
 "You've got to!"<br/>
 "Let me know what I can do to help. I wasn't sure if - "<br/>
