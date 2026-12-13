@@ -90,7 +90,7 @@ Things are different now. They don't see any issue with me after the other teach
 What is happening now, just resignation? Will I see Harper one day bagging groceries with EarPods in? One day in math class will something new get lodged in his brain? <br/>
 
 When I interviewed at my new school I called it a "special interest", and that got me invited into the right circles. Like, imagine you introduced a kid to whales, and now they love whales, it's these neurotypical parents who can't get with the program. I know the truth though, the parents too, that his personality changed. Maybe even his whole reality? <br/>
-The book is for kids, it's only so long. A whole family tree of Osgoroths, and recruiting the knights who had trained with various mentors. It keeps coming, it would need to be a whole other world, or a past life. I know it can't be real because of the magical elements. Though how is my experience real? <br/>
+The book is for kids, it's only so long. A whole family tree of Osgoroths, and recruiting the knights who had trained with various mentors. It keeps coming, it would need to be a whole other world, or a past life. I know it can't be real because of the magical elements. Though how is my experience believable, how is that real? <br/>
 
 My brief final remedy is to burn my copy.
 
